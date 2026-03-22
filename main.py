@@ -15,4 +15,4 @@ async def on_voice_state_update(member, before, after):
         await member.create_dm()
         await member.dm_channel.send(f"Goodbye, {member.name}!")
  
-bot.run("YOUR_BOT_TOKEN")
+bot.run("https://discord.com/api/webhooks/1485269567789072466/xgY1uY7W3tX9h1X_4IdyS4ROcJ2Qx39ffM6xIONV9Y_ge8QToD_XqNfjYbBy0sFA276K")
